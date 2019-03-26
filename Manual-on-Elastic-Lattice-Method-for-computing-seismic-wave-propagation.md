@@ -4,7 +4,7 @@ Elastic Lattice Method (ELM) is a discrete particle numerical method for simulat
 # Getting Started
 To download the ELM, both of 2D and 3D, software packages, type this:
 
-`git clone --recursive https://github.com/yingzi1982/elm.git`
+`git clone --recursive https://github.com/diasgeo/elm.git`
 
 The program is written in C with MPI commands for parallel computing. It consists of the main code `ELM.c`, input parameter file `PARAMETERS.h`, and a number of subroutines. All these files are located within a single directory `src`. Please keep in mind that when you change the head file `PARAMETERS.h`, you should redo the compilation before running.
  
@@ -197,15 +197,15 @@ Example 1:
 
 In the first example, a model with Gaussian top topography and gradient velocity is built, and the source is selected as the explosive source in the middle. The seismic wavefield snapshots are taken and the seismograms are recorded by two stations symmetrically located on the free surface.
 
-![Example 1: model](https://github.com/yingzi1982/elm/blob/master/elm2d/outreach/example1_1.png)
+![Example 1: model](https://github.com/diasgeo/elm/blob/master/elm2d/outreach/example1_1.png)
 
 Fig 1-1: The model deployment.
 
-![Example 1: snapshots](https://github.com/yingzi1982/elm/blob/master/elm2d/outreach/example1_3.gif)
+![Example 1: snapshots](https://github.com/diasgeo/elm/blob/master/elm2d/outreach/example1_3.gif)
 
 Fig 1-2: Animation of seismic wavefield.
 
-![Example 1: seismogram](https://github.com/yingzi1982/elm/blob/master/elm2d/outreach/example1_2.png)
+![Example 1: seismogram](https://github.com/diasgeo/elm/blob/master/elm2d/outreach/example1_2.png)
 
 Fig 1-3: Seismograms.
 
@@ -213,7 +213,7 @@ Example 2:
 
 In the second example, 3 different type of sources are taken in the homogeneous model, e.g., a single force in X direction, an explosive source, and a dip-slip moment tensor source. The seismic wavefield snapshots are taken at the same time.
 
-![Example 2: snapshots](https://github.com/yingzi1982/elm/blob/master/elm2d/outreach/example2.png)
+![Example 2: snapshots](https://github.com/diasgeo/elm/blob/master/elm2d/outreach/example2.png)
 Fig 2: Snapshots of seismic wavefield.
 
 # Reference
