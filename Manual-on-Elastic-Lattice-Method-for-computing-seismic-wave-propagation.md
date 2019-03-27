@@ -22,7 +22,7 @@ You can also simply run the Bash script `run_example.sh` to compile and execute 
 
 # Setting the inputs
 
-A example of `PARAMETERS.h` file is shown below, followed by detailed explanations of every line/section of the file.
+An example of `PARAMETERS.h` file is shown below, followed by detailed explanations of every line/section of the file.
  
 
 
